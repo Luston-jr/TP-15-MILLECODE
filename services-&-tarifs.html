@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coifly Admin - Services & Tarifs</title>
+    <link rel="stylesheet" href="./ASSETS/CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./ASSETS/CSS/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm px-3">
+      <div class="container-fluid">
+        <!-- Logo -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img
+            src="https://tse4.mm.bing.net/th/id/OIP.qmSWuFy30XONEV9mm_MwqgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Coifly Admin"
+            width="40"
+            height="40"
+            class="me-2"
+          />
+          <span class="fw-bold">Coifly Admin</span>
+        </a>
+
+        <!-- Titre de la page -->
+        <h5 class="ms-3 mb-0 fw-semibold d-none d-md-block">Tableau de bord</h5>
+
+        <!-- Barre de recherche + profil -->
+        <div class="ms-auto d-flex align-items-center">
+          <form class="d-none d-md-block me-3">
+            <input
+              class="form-control form-control-sm"
+              type="search"
+              placeholder="Rechercher..."
+            />
+          </form>
+          <div class="dropdown">
+            <a
+              class="d-flex align-items-center text-decoration-none dropdown-toggle"
+              href="#"
+              id="profileDropdown"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <img
+                src="https://tse4.mm.bing.net/th/id/OIP.qmSWuFy30XONEV9mm_MwqgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                alt="Admin"
+                width="32"
+                height="32"
+                class="rounded-circle me-2"
+              />
+              <span>Admin</span>
+            </a>
+            <ul
+              class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="profileDropdown"
+            >
+              <li><a class="dropdown-item" href="#">Profil</a></li>
+              <li><a class="dropdown-item" href="#">Paramètres</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#">Déconnexion</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sidebar -->
+    <div class="sidebar d-flex flex-column p-3">
+      <ul class="nav nav-pills flex-column mb-auto">
+        <li class="nav-item">
+          <a href="index.html" class="nav-link text-dark">Tableau de bord</a>
+        </li>
+        <li>
+          <a href="rendez-vous.html" class="nav-link text-dark">Rendez-vous</a>
+        </li>
+        <li>
+          <a href="services-&-tarifs.html" class="nav-link active"
+            >Services & Tarifs</a
+          >
+        </li>
+        <li>
+          <a href="clients.html" class="nav-link text-dark">Clients</a>
+        </li>
+      </ul>
+      <hr />
+      <div>
+        <label class="form-label small">Taux d'occupation</label>
+        <div class="progress" style="height: 6px">
+          <div
+            class="progress-bar bg-primary"
+            role="progressbar"
+            style="width: 68%"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+      <h4 class="mb-4">Services & Tarifs</h4>
+
+      <!-- Bouton ajouter service -->
+      <div class="mb-3">
+        <button class="btn btn-primary">+ Nouveau service</button>
+      </div>
+
+      <!-- Tableau services -->
+      <div class="card shadow-sm border-0">
+        <div class="card-body p-0">
+          <table class="table mb-0 align-middle">
+            <thead class="table-light">
+              <tr>
+                <th>Service</th>
+                <th>Durée</th>
+                <th>Tarif (FDJ)</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Coupe homme</td>
+                <td>45 min</td>
+                <td>2 500</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    Éditer
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger">
+                    Supprimer
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Brushing</td>
+                <td>40 min</td>
+                <td>3 500</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    Éditer
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger">
+                    Supprimer
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Coloration</td>
+                <td>90 min</td>
+                <td>12 000</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    Éditer
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger">
+                    Supprimer
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Lissage</td>
+                <td>120 min</td>
+                <td>20 000</td>
+                <td>
+                  <button class="btn btn-sm btn-outline-secondary">
+                    Éditer
+                  </button>
+                  <button class="btn btn-sm btn-outline-danger">
+                    Supprimer
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="./ASSETS/JS/bootstrap.min.js"></script>
+  </body>
+</html>
